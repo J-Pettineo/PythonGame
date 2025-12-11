@@ -1,6 +1,8 @@
 # PythonGame
-A short text-based adventure game written in Python 2
-You can run the game from Command Line. It is all menu-driven. 
+A short text-based menu-driven adventure game written in Python 2. This was written using Zed Shaw's Learn Python the Hard Way and was finished in 2018. 
+
+You can run the game from Command Line. 
+
 Instructions 
 
 Winning:
